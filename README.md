@@ -1,4 +1,4 @@
-# 💬 HireChat – Realtime Chat Application
+# 💬 Connectify – Realtime Chat Application
 
 A modern, full-stack realtime messaging platform built with the **MERN Stack** and **Socket.io**, enabling instant communication, user authentication, profile management, image sharing, and online presence tracking.
 
